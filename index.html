@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#10241f">
+    <title>La sfida finale di Natale 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="page-shell">
+        <header class="page-header">
+            <p class="eyebrow">NATALE · 2026</p>
+            <h1>La sfida finale</h1>
+            <p class="intro">Cinque domande. Una sfida da ricordare.</p>
+        </header>
+
+        <section class="progress-section" aria-label="Progresso della sfida">
+            <div class="progress-info">
+                <span id="questionCounter">DOMANDA 1 / 5</span>
+                <span id="progressPercentage">0%</span>
+            </div>
+            <div
+                class="progress-track"
+                id="progressContainer"
+                role="progressbar"
+                aria-label="Domande completate"
+                aria-valuemin="0"
+                aria-valuemax="100"
+                aria-valuenow="0"
+            >
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+        </section>
+
+        <section class="quiz-card" id="questionPanel" aria-labelledby="questionPerson">
+            <div class="card-content">
+                <p class="question-label">DOMANDA</p>
+                <h2 id="questionPerson"></h2>
+                <p class="question-text" id="questionText"></p>
+
+                <form id="answerForm" novalidate>
+                    <div class="answer-area" id="answerArea"></div>
+                    <p class="feedback" id="feedback" role="status" aria-live="polite"></p>
+                    <div class="actions">
+                        <button class="primary-button" type="submit" id="submitButton">
+                            VERIFICA
+                        </button>
+                        <button class="secondary-button" type="button" id="nextButton" hidden>
+                            PROSSIMA DOMANDA
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <section class="quiz-card completion-card" id="completionPanel" aria-labelledby="completionTitle" hidden>
+            <div class="card-content">
+                <p class="question-label">SFIDA COMPLETATA</p>
+                <h2 id="completionTitle">Hai vinto!</h2>
+                <p class="question-text" id="completionMessage">
+                    Hai risposto correttamente a tutte e cinque le domande.
+                </p>
+                <div class="reward-cards" aria-label="I tuoi regali">
+                    <article class="reward-card campoli-card">
+                        <p class="reward-service" id="campoliDisneyPlus" hidden>Disney+</p>
+                        <h3 class="reward-brand">Regalo Campoli</h3>
+                        <p class="reward-description">Il tuo regalo ti aspetta</p>
+                        <button
+                            class="redeem-button"
+                            type="button"
+                            id="campoliRedeemButton"
+                            aria-controls="campoliDisneyPlus campoliGiftQr"
+                            aria-expanded="false"
+                        >
+                            RISCATTA
+                        </button>
+                        <img
+                            class="gift-qr"
+                            id="campoliGiftQr"
+                            src="assets/qr-code-campoli.png"
+                            alt="QR code del regalo Campoli"
+                            width="220"
+                            height="220"
+                            hidden
+                        >
+                    </article>
+                    <article class="reward-card sommonte-card">
+                        <p class="reward-service" id="sommonteDisneyPlus" hidden>Disney+</p>
+                        <h3 class="reward-brand">Regalo Sommonte</h3>
+                        <p class="reward-description">Il tuo regalo ti aspetta</p>
+                        <button
+                            class="redeem-button"
+                            type="button"
+                            id="sommonteRedeemButton"
+                            aria-controls="sommonteDisneyPlus sommonteGiftQr sommonteGiftCode"
+                            aria-expanded="false"
+                        >
+                            RISCATTA
+                        </button>
+                        <img
+                            class="gift-qr"
+                            id="sommonteGiftQr"
+                            src="assets/qr-code-sommonte.png"
+                            alt="QR code del regalo Sommonte"
+                            width="220"
+                            height="220"
+                            hidden
+                        >
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+    <div class="confetti-container" id="confettiContainer" aria-hidden="true"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
