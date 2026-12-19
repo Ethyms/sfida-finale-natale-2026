@@ -1,13 +1,13 @@
 :root {
     color-scheme: dark;
-    --color-ink: #f4f1e8;
-    --color-muted: #b7c3b9;
-    --color-paper: #182b25;
-    --color-paper-raised: #20372f;
-    --color-accent: #d7b765;
-    --color-accent-hover: #e8cc7f;
-    --color-red: #b95051;
-    --color-border: rgba(235, 226, 197, 0.16);
+    --color-ink: #fff1ed;
+    --color-muted: #d0b8ba;
+    --color-paper: #2b171b;
+    --color-paper-raised: #3a2026;
+    --color-accent: #d75c65;
+    --color-accent-hover: #ed7a7f;
+    --color-red: #c84954;
+    --color-border: rgba(255, 220, 220, 0.16);
     --font-body: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
 }
 
@@ -28,9 +28,9 @@ body {
     margin: 0;
     padding: 40px 20px;
     background:
-        radial-gradient(ellipse at 12% 8%, rgba(185, 80, 81, 0.17), transparent 34%),
-        radial-gradient(ellipse at 90% 92%, rgba(215, 183, 101, 0.12), transparent 38%),
-        #0d1916;
+        radial-gradient(ellipse at 12% 8%, rgba(200, 73, 84, 0.24), transparent 34%),
+        radial-gradient(ellipse at 90% 92%, rgba(215, 92, 101, 0.15), transparent 38%),
+        #160b0e;
     color: var(--color-ink);
     font-family: var(--font-body);
     -webkit-font-smoothing: antialiased;
@@ -99,7 +99,7 @@ input {
     height: 7px;
     overflow: hidden;
     border-radius: 999px;
-    background: #2a3c34;
+    background: #48262b;
 }
 
 .progress-bar {
@@ -141,7 +141,7 @@ input {
 
 .question-text {
     margin: 0;
-    color: #e0e5dc;
+    color: #f1e2e0;
     font-size: clamp(17px, 2.5vw, 20px);
     line-height: 1.65;
 }
@@ -171,13 +171,13 @@ input {
 
 .answer-option:hover:not(:disabled) {
     transform: translateY(-1px);
-    border-color: rgba(215, 183, 101, 0.6);
+    border-color: rgba(237, 122, 127, 0.65);
 }
 
 .answer-option[aria-pressed="true"] {
     border-color: var(--color-accent);
-    background: #354336;
-    box-shadow: 0 0 0 2px rgba(215, 183, 101, 0.12);
+    background: #4b262c;
+    box-shadow: 0 0 0 2px rgba(215, 92, 101, 0.18);
 }
 
 .answer-option:disabled {
@@ -192,7 +192,7 @@ input {
     border: 1px solid var(--color-border);
     border-radius: 12px;
     outline: none;
-    background: #111f1a;
+    background: #1e1114;
     color: var(--color-ink);
     font-size: 16px;
     text-align: center;
@@ -200,12 +200,12 @@ input {
 }
 
 .text-answer::placeholder {
-    color: #96a79a;
+    color: #b99a9d;
 }
 
 .text-answer:focus-visible {
     border-color: var(--color-accent);
-    box-shadow: 0 0 0 4px rgba(215, 183, 101, 0.16);
+    box-shadow: 0 0 0 4px rgba(215, 92, 101, 0.2);
 }
 
 .text-answer:disabled {
@@ -223,7 +223,7 @@ input {
     background: linear-gradient(
         90deg,
         var(--color-accent) 0 var(--range-progress, 0%),
-        #33463d var(--range-progress, 0%) 100%
+        #4a2b30 var(--range-progress, 0%) 100%
     );
     cursor: pointer;
 }
@@ -248,7 +248,7 @@ input {
 }
 
 .range-answer:focus-visible {
-    outline: 3px solid rgba(215, 183, 101, 0.65);
+    outline: 3px solid rgba(237, 122, 127, 0.7);
     outline-offset: 6px;
 }
 
@@ -283,7 +283,7 @@ input {
 }
 
 .feedback.success {
-    color: #9bd0a4;
+    color: #f2b1ad;
 }
 
 .feedback.error {
@@ -312,13 +312,13 @@ input {
 
 .primary-button {
     background: var(--color-accent);
-    color: #1a241d;
+    color: #291517;
 }
 
 .primary-button:hover:not(:disabled) {
     transform: translateY(-1px);
     background: var(--color-accent-hover);
-    box-shadow: 0 6px 16px rgba(215, 183, 101, 0.2);
+    box-shadow: 0 6px 16px rgba(200, 73, 84, 0.28);
 }
 
 .secondary-button {
@@ -328,14 +328,14 @@ input {
 }
 
 .secondary-button:hover {
-    border-color: rgba(215, 183, 101, 0.6);
-    background: #2a4036;
+    border-color: rgba(237, 122, 127, 0.65);
+    background: #49262c;
 }
 
 .primary-button:focus-visible,
 .secondary-button:focus-visible,
 .answer-option:focus-visible {
-    outline: 3px solid rgba(215, 183, 101, 0.65);
+    outline: 3px solid rgba(237, 122, 127, 0.7);
     outline-offset: 3px;
 }
 
